@@ -710,7 +710,7 @@ const SundaySchoolApp = () => {
     //     ],
     // });
     const [contentData, setContentData] = useState<ContentData>({
-        lessonDate: "October 26, 2025",
+        lessonDate: "November 2, 2025",
         lessonTitle: "Your Position About Jesus Christ (Part 1)",
         memoryVerse:
             "He saith unto them, but whom say ye that I am? — Matt. 16:15",
